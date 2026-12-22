@@ -28,42 +28,46 @@ const handler = async (m, {conn, usedPrefix, usedPrefix: _p, __dirname, text, is
 
 
 const document = doc[Math.floor(Math.random() * doc.length)];
- const userHw = global.db.data.users[m.sender] || {};
- const str = `🦇🕸️ 🎃 🕸️🦇 🎃 🦇🕸️ 🎃 🕸️🦇
+ const userNav = global.db.data.users[m.sender] || {};
+ const str = `❄️🎄 🎁 🎄❄️ 🎁 ❄️🎄 🎁 🎄❄️
 ╔◊ •═════════════════• ◊╗
-║🕸️ 🎃 \`𝑵𝒂𝒖𝒇𝒓𝒂𝒁𝒂𝒑𝒑-𝑴𝑫\` 👻 🕸️
-║🕸️ _𝙃𝙖𝙡𝙡𝙤𝙬𝙚𝙚𝙣 𝙀𝙙𝙞𝙩𝙞𝙤𝙣_ 🕸️
+║❄️ 🎄 \`𝑵𝒂𝒖𝒇𝒓𝒂𝒁𝒂𝒑𝒑-𝑴𝑫\` 🎅 ❄️
+║❄️ _𝘾𝙝𝙧𝙞𝙨𝙩𝙢𝙖𝙨 𝙀𝙙𝙞𝙩𝙞𝙤𝙣_ ❄️
 ║•┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄•
-║🦇 𝘏𝘰𝘭𝘢 ${taguser}
+║🎅 𝘏𝘰𝘭𝘢 ${taguser}
 ║🕯️ ${date}
 ╚◊ •═════════════════• ◊╝
 
 ╔◊ •═════════════════• ◊╗
-║      🕸️ 🎃 \`𝗘𝗩𝗘𝗡𝗧𝗢 𝗛𝗔𝗟𝗟𝗢𝗪𝗘𝗘𝗡\` 👻 🕸️
+║      ❄️ 🎄 \`𝗘𝗩𝗘𝗡𝗧𝗢 𝗡𝗔𝗩𝗜𝗗𝗔𝗗\` 🎅 ❄️
 ╠◊ •═════════════════• ◊╝
-║🍬 \`Dulces\` ➝ ${userHw.dulces || 0}
-║🎟️ \`Tickets\` ➝ ${userHw.ticketsHw || 0}
+║🍪 \`Galletas\` ➝ ${userNav.galletas || 0}
+║🎟️ \`Tickets\` ➝ ${userNav.ticketsNav || 0}
 ║•┄┄┄┄┄┄┄┄┄┄┄•
-> _#halloween_ 📜 _menú del evento_
-> _#truco_ 🍬 / _#trato_ 🍭
-> _#calabaza_ 🎃
-> _#fantasma_ 👻
-> _#cazar_ 🔦
-> _#cementerio_ ⚰️
-> _#ouija *pregunta*_ 🔮
-> _#acertijo_ 🧩
-> _#disfraz_ 🎭
-> _#susto *@usuario*_ 😱
-> _#regalardulces *@usuario cantidad*_ 🎁
-> _#pocion *cantidad*_ 🧪
-> _#perfilhw_ 🦇
-> _#topdulces_ 🏆
-> _#canjear_ 🎟️
+> _#navidad_ 📜 _menú del evento_
+> _#calcetin_ 🧦 _diario_
+> _#abrirregalo_ 🎁
+> _#hornear_ 🍪 → _#ya_
+> _#trineo_ 🦌 → _#subir_
+> _#guerranieve_ ❄️ → _#equipo rojo_
+> _#arbol_ 🎄 → _#adornar_
+> _#krampus_ 👹 → _#atrapar_
+> _#amigosecreto_ 🎁 → _#participar_
+> _#emojinavidad_ 🧩
+> _#bolanieve *@usuario*_ ☃️
+> _#estrella *cantidad*_ ⭐ → _#elegir_
+> _#listasanta *@usuario*_ 🎅
+> _#cuentaregresiva_ ⏳
+> _#regalargalletas *@usuario cantidad*_ 🎁
+> _#navperfil_ 🎄
+> _#topnavidad_ 🏆
+> _#tickets_ 🎟️
 ╰•─────────────────•╯
 > 🎁 _Más tickets = más chances de ganar un bot en el sorteo_
+> ⏳ _El evento termina el 28 de diciembre_
 
 ╔◊ •═════════════════• ◊╗
-║🕸️ ✨ \`𝗧𝗨𝗦 𝗥𝗘𝗖𝗨𝗥𝗦𝗢𝗦\` ✨ 🕸️
+║❄️ ✨ \`𝗧𝗨𝗦 𝗥𝗘𝗖𝗨𝗥𝗦𝗢𝗦\` ✨ ❄️
 ║•┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄•
 ║🚻 \`Nivel\` ➝ ${level}
 ║•┄┄┄┄┄┄┄┄┄┄┄•
@@ -80,7 +84,7 @@ const document = doc[Math.floor(Math.random() * doc.length)];
 ${readMore}
 
 ╔◊ •═════════════════• ◊╗
-║        🕸️ 🗂️ \`INFORMACION\` 🗂️ 🕸️
+║        ❄️ 🗂️ \`INFORMACION\` 🗂️ ❄️
 ╠◊ •═════════════════• ◊╝
 > _#contactos_
 > _#cuentasnz_
@@ -94,7 +98,7 @@ ${readMore}
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║            🕸️ 🟢 \`ON Y OFF\` 🔴 🕸️
+║            ❄️ 🟢 \`ON Y OFF\` 🔴 ❄️
 ╠◊ •═════════════════• ◊╝
 > _#on *antiprivado*_ 
 > _#on *restrict*_
@@ -136,7 +140,7 @@ ${readMore}
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║        🕸️ ⬇️ \`DESCARGADOR\` ⬇️ 🕸️
+║        ❄️ ⬇️ \`DESCARGADOR\` ⬇️ ❄️
 ╠◊ •═════════════════• ◊╝
 > _#instagram *url*_
 > _#mediafire *url*_
@@ -157,14 +161,14 @@ ${readMore}
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║          🕸️ ✨ \`NO COMMAND\` ✨ 🕸️
+║          ❄️ ✨ \`NO COMMAND\` ✨ ❄️
 ╠◊ •═════════════════• ◊╝
 > _bot_
 > _admins_
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║       🕸️ 👥 \`CONFIG GROUP\` 👥 🕸️
+║       ❄️ 👥 \`CONFIG GROUP\` 👥 ❄️
 ╠◊ •═════════════════• ◊╝
 > _#add *numero*_
 > _#kick *responder*_
@@ -186,7 +190,7 @@ ${readMore}
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║     🕸️ ♻️ \`MENU ALEATORIO\` ♻️ 🕸️
+║     ❄️ ♻️ \`MENU ALEATORIO\` ♻️ ❄️
 ╠◊ •═════════════════• ◊╝
 > _#inspect *url grupal*_
 > _#chatgpt *texto*_
@@ -209,7 +213,7 @@ ${readMore}
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║   🕸️ 👑 \`MENU PARA OWNERS\` 👑 🕸️
+║   ❄️ 👑 \`MENU PARA OWNERS\` 👑 ❄️
 ╠◊ •═════════════════• ◊╝
 > _#setprefix *prefix*_
 > _#resetprefix_
@@ -231,7 +235,7 @@ ${readMore}
 ╰•─────────────────•╯
 
 ╔◊ •═════════════════• ◊╗
-║     🕸️ 🪙 \`RPG / ECONOMÍA\` 🪙 🕸️
+║     ❄️ 🪙 \`RPG / ECONOMÍA\` 🪙 ❄️
 ╠◊ •═════════════════• ◊╝
 > _#cofre_
 > _#balance_
@@ -248,8 +252,8 @@ ${readMore}
 > _#unreg_
 ╰•─────────────────•╯
 
-> 🎃 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥-𝙈𝘿 · 𝙃𝙖𝙡𝙡𝙤𝙬𝙚𝙚𝙣 👻
-🦇🕸️ 🎃 🕸️🦇 🎃 🦇🕸️ 🎃 🕸️🦇`.trim();     if (m.isGroup) { 
+> 🎄 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥-𝙈𝘿 · 𝙉𝙖𝙫𝙞𝙙𝙖𝙙 🎅
+❄️🎄 🎁 🎄❄️ 🎁 ❄️🎄 🎁 🎄❄️`.trim();     if (m.isGroup) { 
  // await conn.sendFile(m.chat, vn, 'menu.mp3', null, m, true, { type: 'audioMessage', ptt: true})
       const fkontak2 = {'key': {'participants': '0@s.whatsapp.net', 'remoteJid': 'status@broadcast', 'fromMe': false, 'id': 'Halo'}, 'message': {'contactMessage': {'vcard': `BEGIN:VCARD\nVERSION:3.0\nN:Sy;Bot;;;\nFN:y\nitem1.TEL;waid=${m.sender.split('@')[0]}:${m.sender.split('@')[0]}\nitem1.X-ABLabel:Ponsel\nEND:VCARD`}}, 'participant': '0@s.whatsapp.net'};
       conn.sendMessage(m.chat, {image: pp, caption: str.trim(), mentions: [...str.matchAll(/@([0-9]{5,16}|0)/g)].map((v) => v[1] + '@s.whatsapp.net')}, {quoted: m});

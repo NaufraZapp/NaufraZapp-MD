@@ -17,7 +17,7 @@ const handler = async (m, {
   });
   // conn.sendButton(m.chat, `_Navidad 🧑‍🎄_`, author, mystic, [['🔄 𝚂𝙸𝙶𝚄𝙸𝙴𝙽𝚃𝙴 🔄', `${usedPrefix + command}`]], m)
 };
-handler.help = ['navidad'];
+handler.help = ['fotonavidad'];
 handler.tags = ['internet'];
-handler.command = /^(navidad)$/i;
+handler.command = /^(fotonavidad|imagennavidad)$/i; // #navidad ahora es el menú del evento
 export default handler;

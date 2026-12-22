@@ -34,14 +34,14 @@ global.suittag = ['51927339074'];
 global.prems = ['51927339074'];
 
 // ❒═════════════════◊【 𝐍𝐎𝐌𝐁𝐑𝐄𝐒 】◊═════════════════❒
-// 🎃 Nombres de Halloween. Después del evento puedes volver a los originales (comentados abajo)
-global.packname = '🎃 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥 𝙃𝙖𝙡𝙡𝙤𝙬𝙚𝙚𝙣 👻';
+// 🎄 Nombres de Navidad. Después del evento puedes volver a los originales (comentados abajo)
+global.packname = '🎄 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥 𝙉𝙖𝙫𝙞𝙙𝙖𝙙 🎅';
 // global.packname = '🌎 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥-𝙈𝘿 🌎';
 global.author = '𝙉𝙖𝙪𝙛𝙧𝙖𝙜𝙤';
-global.wm = '🎃 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥-𝙈𝘿 · 𝙃𝙖𝙡𝙡𝙤𝙬𝙚𝙚𝙣 🦇';
+global.wm = '🎄 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥-𝙈𝘿 · 𝙉𝙖𝙫𝙞𝙙𝙖𝙙 ❄️';
 // global.wm = '👑 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥-𝙈𝘿 👑';
 global.sk = '♨️ 𝙉𝙖𝙪𝙛𝙧𝙖𝙕𝙖𝙥𝙥 ♨️';
-global.titulowm = '👻 𝙉𝙖𝙪𝙛𝙧𝙖𝘽𝙤𝙩 𝙃𝙖𝙡𝙡𝙤𝙬𝙚𝙚𝙣 🎃';
+global.titulowm = '🎅 𝙉𝙖𝙪𝙛𝙧𝙖𝘽𝙤𝙩 𝙉𝙖𝙫𝙞𝙙𝙖𝙙 🎄';
 // global.titulowm = '🏙️ 𝙉𝙖𝙪𝙛𝙧𝙖𝘽𝙤𝙩-𝙈𝘿 🏙️';
 global.titulowm2 = `𝙉𝙖𝙪𝙛𝙧𝙖𝙜𝙤 ✨`
 global.igfg = '𝙉𝙖𝙪𝙛𝙧𝙖𝙜𝙤';
