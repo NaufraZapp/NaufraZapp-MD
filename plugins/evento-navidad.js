@@ -866,19 +866,21 @@ ${lista}
 
 /* ─────────────── Respuestas sin comando (adivina el emoji) ─────────────── */
 
+// ⚠️ En este bot, si "before" devuelve true se SALTAN los comandos de este plugin.
+// Por eso siempre devuelve false: solo mira si alguien acertó el emoji y deja pasar todo.
 handler.before = async function(m) {
-  if (!m.isGroup || !m.text || m.fromMe) return !0;
+  if (!m.isGroup || !m.text || m.fromMe) return false;
   const e = global.navidad?.emoji?.[m.chat];
-  if (!e || Date.now() > e.vence) return !0;
+  if (!e || Date.now() > e.vence) return false;
   const t = sinTildes(m.text);
-  if (/^[#./!]/.test(t)) return !0;
-  if (!e.r.some((r) => t === sinTildes(r) || t.includes(sinTildes(r)))) return !0;
+  if (/^[#./!]/.test(t)) return false;
+  if (!e.r.some((r) => t === sinTildes(r) || t.includes(sinTildes(r)))) return false;
   delete global.navidad.emoji[m.chat];
   const user = usuario(m.sender);
   user.galletas += 50;
   await this.sendMessage(m.chat, {text: `${CABECERA}\n\n🧩 *ADIVINA EL EMOJI NAVIDEÑO*\n\n         ${e.e}\n\n🎉 ¡${tag(m.sender)} acertó: *${e.r[0]}*!\n+50 🍪`, edit: e.key, mentions: [m.sender]}).catch(() => {});
   await m.react('🎉').catch(() => {});
-  return !0;
+  return false;
 };
 
 handler.help = ['navidad', 'calcetin', 'abrirregalo', 'hornear', 'trineo', 'guerranieve', 'arbol', 'adornar', 'krampus', 'amigosecreto', 'emojinavidad', 'bolanieve', 'estrella', 'listasanta', 'cuentaregresiva', 'regalargalletas', 'galletas', 'navperfil', 'topnavidad', 'tickets', 'sorteonavidad'];

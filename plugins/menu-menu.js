@@ -3,9 +3,9 @@ import fetch from 'node-fetch';
 const handler = async (m, {conn, usedPrefix, usedPrefix: _p, __dirname, text, isPrems}) => {
   if (usedPrefix == 'a' || usedPrefix == 'A') return;
   try {
-    // Imagen del menú al azar entre todas las del bot (Menu.png, Menu2.jpg ... Menu7.png)
-    const imagenesMenu = ['./Menu.png', './Menu2.jpg', './Menu3.png', './Menu4.jpg', './Menu5.png', './Menu6.jpg', './Menu7.png'].filter((f) => fs.existsSync(f));
-    const pp = imagenesMenu.length ? fs.readFileSync(imagenesMenu[Math.floor(Math.random() * imagenesMenu.length)]) : imagen1;
+    // Imagen del menú: siempre la misma, Menu2.jpg (global.imagen1 en config.js), igual que los otros menús.
+    // Para cambiarla, reemplaza el archivo Menu2.jpg por tu imagen (con el mismo nombre).
+    const pp = imagen1;
     // let vn = './media/menu.mp3'
     const img = './Menu2.jpg';
     const d = new Date(new Date + 3600000);

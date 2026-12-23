@@ -6,7 +6,7 @@ import path, {join} from 'path';
 import {fileURLToPath, pathToFileURL} from 'url';
 import {platform} from 'process';
 import * as ws from 'ws';
-import {readdirSync, statSync, unlinkSync, existsSync, readFileSync, rmSync, watch} from 'fs';
+import {readdirSync, statSync, unlinkSync, existsSync, readFileSync, rmSync, watch, mkdirSync} from 'fs';
 import yargs from 'yargs';
 import {spawn} from 'child_process';
 import lodash from 'lodash';
@@ -229,8 +229,14 @@ if (!opts['test']) {
 if (opts['server']) (await import('./server.js')).default(global.conn, PORT);
 
 
+// Carpetas que el bot necesita: se crean solas si no existen
+for (const carpeta of ['./tmp', './BotsWhatsAppOFC']) {
+  try { mkdirSync(join(__dirname, carpeta), {recursive: true}); } catch {}
+}
+
 function clearTmp() {
   const tmp = [join(__dirname, './tmp')];
+  try { mkdirSync(tmp[0], {recursive: true}); } catch {}
   const filename = [];
   tmp.forEach((dirname) => readdirSync(dirname).forEach((file) => filename.push(join(dirname, file))));
   return filename.map((file) => {
@@ -277,6 +283,10 @@ console.log(chalk.bold.red(`ⓘ Algo salio mal durante la eliminación, archivos
 }}
 
 function purgeOldFiles() {
+// ⚠️ DESACTIVADO: borraba los archivos de la sesión (NaufraBotSession) cada 3 minutos.
+// Eso daña la sesión y provoca mensajes que no se leen o desconexiones.
+// La carpeta de la sesión NUNCA se debe borrar sola.
+return
 const directories = ['./NaufraBotSession/', './BotsWhatsAppOFC/']
 const oneHourAgo = Date.now() - (60 * 60 * 1000)
 directories.forEach(dir => {
